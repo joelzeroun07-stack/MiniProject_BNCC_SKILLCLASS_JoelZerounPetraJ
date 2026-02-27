@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joel Zeroun | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <h1 class="logo">Joel Zeroun</h1>
+
+        <button class="hamburger" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                        🌙
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<script src="script.js"></script>
+<main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div>
+                <h2>Computer Science Student Building Scalable & User-Focused Digital Solutions</h2>
+                <p>
+                    I design and develop structured, responsive, and production-ready web experiences 
+                    by combining logical problem-solving with modern development practices.
+                </p>
+                <a href="#projects" class="btn-primary" aria-label="View my projects">
+                    View My Work
+                </a>
+            </div>
+            <img src="assets/profile.jpeg" alt="Professional profile photo of Your Name" class="hero-img">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am a Computer Science student with a strong interest in Cyber Security. My academic journey has trained me to think logically, 
+                write clean code, and approach problems systematically.
+            </p>
+            <p>
+                Beyond coursework, I am passionate about building projects that connect 
+                technology with real user needs. I enjoy transforming abstract ideas 
+                into structured systems — from designing database logic to implementing 
+                responsive front-end interfaces.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects Showcase</h2>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Designed and developed a fully responsive personal portfolio 
+                        using semantic HTML and modern CSS. Implemented Flexbox, CSS Grid, 
+                        and reusable variables to ensure scalability and maintainability.
+                    </p>
+                    <span class="tech-stack">HTML • CSS • Responsive Design</span>
+                </div>
+
+                <div class="project-card">
+                    <h3>Inventory Management System</h3>
+                    <p>
+                        Built a structured CRUD-based system to manage product data efficiently. 
+                        Focused on data validation, structured logic flow, and optimized storage handling.
+                    </p>
+                    <span class="tech-stack">C Programming • File Handling</span>
+                </div>
+
+                <div class="project-card">
+                    <h3>Student Data Analysis</h3>
+                    <p>
+                        Developed a data-processing script to analyze academic performance trends. 
+                        Implemented structured arrays and algorithmic logic to generate statistical outputs.
+                    </p>
+                    <span class="tech-stack">Python • Data Processing</span>
+                </div>
+                
+            </div>
+            <div style="text-align:center; margin-top:2rem;">
+    <a href="https://github.com/joelzeroun07-stack"
+       target="_blank"
+       class="btn-primary">
+       View All Projects on GitHub →
+    </a>
+</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required aria-label="Your Name">
+                <input type="email" placeholder="Your Email" required aria-label="Your Email">
+                <textarea placeholder="Your Message" rows="5" required aria-label="Your Message"></textarea>
+                <button type="submit" class="btn-primary" aria-label="Send message">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 Your Name. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Node (just in case future upgrade)
+node_modules/
+
+# Logs
+*.log
